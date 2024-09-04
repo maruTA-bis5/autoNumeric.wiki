@@ -1,4 +1,4 @@
-681-trial: 
+681-trialブランチからビルドしたもの: 
 [dist.tar.gz](https://github.com/user-attachments/files/16870433/dist.tar.gz)
 
 PrimeFaces 12.0.0 Showcaseに適用してみたもの: https://8.gigafile.nu/0909-b7bb37d0c32f84157ecd95f73a8f9f227  
